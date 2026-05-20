@@ -1,0 +1,7 @@
+config_id,algo,params,runs,hash_ms_median,hash_ms_q1,hash_ms_q3,hash_ms_min,hash_ms_max,verify_ms_median,verify_ms_q1,verify_ms_q3,peak_rss_kib,theoretical_kib,overhead_kib,hashcat_mode
+profile_owasp_min,argon2id,"m=19456 t=2 p=1",3,15.877,15.786,21.950,15.786,21.950,15.818,15.762,19.018,38208,19456,18752,34000
+profile_owasp_balanced,argon2id,"m=47104 t=1 p=1",3,28.310,28.263,32.930,28.263,32.930,28.115,27.993,28.209,65976,47104,18872,34000
+profile_rfc9106_low,argon2id,"m=65536 t=3 p=4",3,55.309,54.936,59.475,54.936,59.475,56.514,56.165,59.842,84568,65536,19032,34000
+profile_rfc9106_high,argon2id,"m=2097152 t=1 p=4",3,1090.077,1089.655,1242.696,1089.655,1242.696,1086.455,1084.685,1091.483,2116336,2097152,19184,34000
+profile_bcrypt_min,bcrypt,cost=10,3,48.753,48.571,48.867,48.571,48.867,48.670,48.613,51.253,18340,4,18336,3200
+profile_bcrypt_default,bcrypt,cost=12,3,194.421,194.178,194.475,194.178,194.475,194.302,194.230,200.108,18448,4,18444,3200

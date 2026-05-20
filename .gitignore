@@ -1,0 +1,20 @@
+/vendor/
+/node_modules/
+/composer.lock
+/.idea/
+/.vscode/
+/.DS_Store
+*.log
+
+# SQLite database files
+/data/*.sqlite
+/data/*.sqlite-journal
+/data/*.db
+
+# Benchmark output (CSV + hash files), keep only directory + .gitkeep
+/benchmark/results/*
+!/benchmark/results/.gitkeep
+!/benchmark/results/sample_summary.csv
+
+# PHP CGI / built-in server pid
+*.pid
